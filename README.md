@@ -7,18 +7,3 @@
   <a href="https://linkedin.com/in/vyshnvv">LinkedIn</a>
 </p>
 
-## About
-
-Network engineer in India, working on networks, servers and IT assets.
-
-## Works with
-
-- Firewalls: Palo Alto, Sophos
-- SD-WAN: Silver Peak
-- Networking: UniFi
-
-## Certifications
-
-- Cisco CCNA
-- Fortinet NSE 3
-- Google Cybersecurity
