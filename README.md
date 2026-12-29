@@ -8,9 +8,7 @@
 
 ## 👋 About
 
-I keep networks secure, segmented and observable.
-Day job: firewalls, SD-WAN and identity across an enterprise environment.
-Off hours: breaking and rebuilding my own lab to see what the traffic actually does.
+I build the part of the network that says no, then read the logs to see who kept asking.
 
 
 ## 🏅 Certifications
