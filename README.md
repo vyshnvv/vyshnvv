@@ -51,9 +51,3 @@
 </p>
 
 <br>
-
-<p align="center">
-  <a href="mailto:vyshnav.rajesh@outlook.com">vyshnav.rajesh@outlook.com</a> ·
-  <a href="https://linkedin.com/in/vyshnvv">LinkedIn</a>
-</p>
-
