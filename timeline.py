@@ -34,7 +34,7 @@ def render(today, theme):
     assert fonts, f"no embedded fonts in {CARD}"
     rows = [(f"{month_name(s)} to {month_name(e)}, {duration(months(s, e, today))}", r, o) for s, e, r, o in JOBS]
     rows.append(COLLEGE)
-    y, marks, labels = 40, [], []
+    y, marks, labels = 68, [], []
     for i, (when, role, org) in enumerate(rows):
         marks.append(f'<circle cx="76" cy="{y}" r="5" fill="{"#e0444a" if i == 0 else past}"/>')
         labels.append(f'<text class="role" x="94" y="{y+5}">{escape(role)}</text><text class="sub" x="94" y="{y+25}">{escape(org)}</text>'
@@ -46,13 +46,15 @@ def render(today, theme):
 <style>
 {fonts}
 svg{{font-family:"Segoe UI",CardSans,sans-serif}}
+.head{{font-size:16px;font-weight:600;fill:{ink}}}
 .role{{font-size:16px;font-weight:600;fill:{ink}}}
 .sub{{font-size:12px;fill:{muted}}}
 .packet{{animation:tx 3s linear infinite}}
-@keyframes tx{{from{{transform:translateY({last}px)}}to{{transform:translateY(40px)}}}}
+@keyframes tx{{from{{transform:translateY({last}px)}}to{{transform:translateY(68px)}}}}
 @media (prefers-reduced-motion:reduce){{.packet{{display:none}}}}
 </style>
-<path d="M76 40V{last}" stroke="{line}" stroke-width="2"/>
+<text class="head" x="71" y="24">Career Timeline</text><path d="M71 38h32" stroke="#e0444a" stroke-width="3"/>
+<path d="M76 68V{last}" stroke="{line}" stroke-width="2"/>
 {"".join(marks)}<circle class="packet" r="2.5" cx="76" cy="0" fill="#fff"/>{"".join(labels)}
 </svg>
 '''
