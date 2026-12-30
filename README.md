@@ -3,6 +3,8 @@
 </p>
 
 <br>
+<hr>
+<br>
 
 <p align="center">
   <picture>
@@ -13,10 +15,5 @@
     <source media="(prefers-color-scheme: dark)" srcset="./certs-dark.svg">
     <img src="./certs-light.svg" width="360" align="top" alt="Certificates">
   </picture>
-</p>
-
-<p align="center">
-  <a href="mailto:vyshnav.rajesh@outlook.com">vyshnav.rajesh@outlook.com</a> ·
-  <a href="https://linkedin.com/in/vyshnvv">LinkedIn</a>
 </p>
 
