@@ -17,14 +17,14 @@
 
 <br>
 
-<p align="center">
+<p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./tech-dark.svg">
     <img src="./tech-light.svg" width="360" alt="Tech Stack">
   </picture>
 </p>
 
-<p align="center">
+<p align="left">
   <sub>Networking</sub><br><br>
   <img src="https://cdn.simpleicons.org/cisco" height="32" alt="Cisco" title="Cisco">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/fortinet" height="32" alt="Fortinet" title="Fortinet">&nbsp;&nbsp;
@@ -32,7 +32,7 @@
   <img src="https://cdn.simpleicons.org/ubiquiti" height="32" alt="Ubiquiti" title="Ubiquiti">&nbsp;&nbsp;
 </p>
 
-<p align="center">
+<p align="left">
   <sub>Tools</sub><br><br>
   <img src="https://cdn.simpleicons.org/git" height="32" alt="Git" title="Git">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/sap" height="32" alt="SAP" title="SAP">&nbsp;&nbsp;
@@ -45,7 +45,7 @@
   <img src="https://cdn.simpleicons.org/googlecloud" height="32" alt="Google Cloud Console" title="Google Cloud Console">&nbsp;&nbsp;
 </p>
 
-<p align="center">
+<p align="left">
   <sub>Languages</sub><br><br>
   <img src="https://cdn.simpleicons.org/python" height="32" alt="Python" title="Python">&nbsp;&nbsp;
 </p>
