@@ -3,6 +3,13 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./timeline-dark.svg">
+    <img src="./timeline-light.svg" width="360" alt="Career timeline">
+  </picture>
+</p>
+
+<p align="center">
   <a href="mailto:vyshnav.rajesh@outlook.com">vyshnav.rajesh@outlook.com</a> ·
   <a href="https://linkedin.com/in/vyshnvv">LinkedIn</a>
 </p>
