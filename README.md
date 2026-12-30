@@ -2,6 +2,8 @@
   <img src="./id-card-readme.svg" width="360" alt="Vyshnav Rajesh, Network Engineer, CCNA Certified">
 </p>
 
+<br>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./timeline-dark.svg">
